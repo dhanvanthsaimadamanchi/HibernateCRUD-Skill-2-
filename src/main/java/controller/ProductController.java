@@ -1,4 +1,4 @@
-package com.example.productcrud;
+package controller;
 
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;

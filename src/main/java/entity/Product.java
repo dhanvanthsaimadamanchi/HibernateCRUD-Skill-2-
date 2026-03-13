@@ -1,4 +1,4 @@
-package com.example.productcrud;
+package entity;
 
 import jakarta.persistence.*;
 
